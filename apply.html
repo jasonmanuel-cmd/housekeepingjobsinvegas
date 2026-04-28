@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Apply for Housekeeping Work – Housekeeping Jobs in Vegas</title>
+  <meta name="description" content="Apply for housekeeping and domestic work in Las Vegas. Fill out a simple form, upload your photos, and get connected with homeowners."/>
+  <link rel="canonical" href="https://housekeepingjobsinvegas.com/apply.html"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html" class="brand">Housekeeping <span>Jobs in Vegas</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="apply.html" class="active">Apply</a>
+        <a href="post-request.html">Post a Request</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-header">
+    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+      <span class="pill-green pill">💼 Job Applications</span>
+    </div>
+    <h1>Apply for domestic work</h1>
+    <p>Fill out the form below to be considered for housekeeping and domestic positions in the Las Vegas area.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1.4fr .6fr;gap:36px;align-items:start;">
+    <div class="card">
+      <form class="form" id="apply-form" method="POST" enctype="multipart/form-data">
+
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div class="field">
+            <label class="label" for="apply-fname">First name *</label>
+            <input id="apply-fname" name="first_name" type="text" placeholder="Jane" required/>
+          </div>
+          <div class="field">
+            <label class="label" for="apply-lname">Last name *</label>
+            <input id="apply-lname" name="last_name" type="text" placeholder="Smith" required/>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-phone">Phone number *</label>
+          <input id="apply-phone" name="phone" type="tel" placeholder="(702) 555-0100" required/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-email">Email address *</label>
+          <input id="apply-email" name="email" type="email" placeholder="jane@example.com" required/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-type">Type of work *</label>
+          <select id="apply-type" name="work_type" required>
+            <option value="" disabled selected>Select work type...</option>
+            <option>General housekeeping</option>
+            <option>Deep cleaning</option>
+            <option>Laundry &amp; ironing</option>
+            <option>Childcare &amp; housekeeping</option>
+            <option>Elderly care &amp; housekeeping</option>
+            <option>Move-in / move-out cleaning</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-experience">Years of experience *</label>
+          <select id="apply-experience" name="experience" required>
+            <option value="" disabled selected>Select experience...</option>
+            <option>Less than 1 year</option>
+            <option>1–2 years</option>
+            <option>3–5 years</option>
+            <option>5+ years</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-availability">Availability *</label>
+          <select id="apply-availability" name="availability" required>
+            <option value="" disabled selected>Select availability...</option>
+            <option>Full-time</option>
+            <option>Part-time</option>
+            <option>Weekends only</option>
+            <option>Flexible</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-rate">Expected hourly rate ($)</label>
+          <input id="apply-rate" name="hourly_rate" type="text" placeholder="e.g. $18/hr"/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-about">Tell us about yourself *</label>
+          <textarea id="apply-about" name="about" placeholder="Briefly describe your experience, skills, and why you're a great fit..." required></textarea>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-photos">Upload photos (optional)</label>
+          <input id="apply-photos" name="photos" type="file" accept="image/*" multiple/>
+          <span class="subtle">JPG, PNG, or WebP. Max 5 photos.</span>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apply-references">References (optional)</label>
+          <textarea id="apply-references" name="references" placeholder="Name, relationship, and contact info..." style="min-height:80px;"></textarea>
+        </div>
+
+        <div class="actions" style="margin-top:8px;">
+          <button class="button button-green" type="submit" id="apply-submit">Submit Application</button>
+          <span class="subtle">We'll follow up within 48 hours.</span>
+        </div>
+      </form>
+    </div>
+
+    <div style="display:grid;gap:18px;">
+      <div class="card">
+        <h3>What to expect</h3>
+        <ul>
+          <li>Review within 1–2 business days</li>
+          <li>We'll contact you by phone or email</li>
+          <li>No agency fees — ever</li>
+          <li>Local Vegas positions only</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Good to know</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0;">Your information is kept private and only shared with homeowners you're matched with. We never sell your data.</p>
+      </div>
+      <div style="padding:18px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:var(--radius);">
+        <p style="font-size:14px;color:#065f46;margin:0;">✓ <strong>100% free</strong> — applying for work on this site costs nothing.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Housekeeping Jobs in Vegas. All rights reserved.</span>
+    <div style="display:flex;gap:18px;">
+      <a href="index.html">Home</a>
+      <a href="post-request.html">Post a Request</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>

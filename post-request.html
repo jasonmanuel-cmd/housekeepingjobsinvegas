@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Post a Cleaning Request – Housekeeping Jobs in Vegas</title>
+  <meta name="description" content="Post a housekeeping or cleaning request in Las Vegas. Describe your needs and get matched with qualified local domestic workers."/>
+  <link rel="canonical" href="https://housekeepingjobsinvegas.com/post-request.html"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html" class="brand">Housekeeping <span>Jobs in Vegas</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="apply.html">Apply</a>
+        <a href="post-request.html" class="active">Post a Request</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-header">
+    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+      <span class="pill">🏠 For Homeowners</span>
+    </div>
+    <h1>Post a cleaning request</h1>
+    <p>Tell us what you need and we'll match you with qualified housekeeping professionals in Las Vegas.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1.4fr .6fr;gap:36px;align-items:start;">
+    <div class="card">
+      <form class="form" id="request-form" method="POST">
+
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div class="field">
+            <label class="label" for="req-fname">First name *</label>
+            <input id="req-fname" name="first_name" type="text" placeholder="Alex" required/>
+          </div>
+          <div class="field">
+            <label class="label" for="req-lname">Last name *</label>
+            <input id="req-lname" name="last_name" type="text" placeholder="Johnson" required/>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-phone">Phone number *</label>
+          <input id="req-phone" name="phone" type="tel" placeholder="(702) 555-0100" required/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-email">Email address *</label>
+          <input id="req-email" name="email" type="email" placeholder="alex@example.com" required/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-area">Las Vegas area / neighborhood *</label>
+          <input id="req-area" name="neighborhood" type="text" placeholder="e.g. Summerlin, Henderson, North Las Vegas" required/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-type">Type of service needed *</label>
+          <select id="req-type" name="service_type" required>
+            <option value="" disabled selected>Select service type...</option>
+            <option>General weekly / bi-weekly housekeeping</option>
+            <option>One-time deep clean</option>
+            <option>Move-in / move-out cleaning</option>
+            <option>Laundry &amp; ironing</option>
+            <option>Childcare &amp; housekeeping combo</option>
+            <option>Elderly companion &amp; light housekeeping</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div class="field">
+            <label class="label" for="req-bedrooms">Bedrooms</label>
+            <select id="req-bedrooms" name="bedrooms">
+              <option value="" disabled selected>Select...</option>
+              <option>Studio</option>
+              <option>1 bedroom</option>
+              <option>2 bedrooms</option>
+              <option>3 bedrooms</option>
+              <option>4+ bedrooms</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="label" for="req-bathrooms">Bathrooms</label>
+            <select id="req-bathrooms" name="bathrooms">
+              <option value="" disabled selected>Select...</option>
+              <option>1</option>
+              <option>1.5</option>
+              <option>2</option>
+              <option>2.5</option>
+              <option>3+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-frequency">Frequency *</label>
+          <select id="req-frequency" name="frequency" required>
+            <option value="" disabled selected>How often?</option>
+            <option>One-time</option>
+            <option>Weekly</option>
+            <option>Bi-weekly (every 2 weeks)</option>
+            <option>Monthly</option>
+            <option>To be discussed</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-budget">Budget per session (optional)</label>
+          <input id="req-budget" name="budget" type="text" placeholder="e.g. $80–$120"/>
+        </div>
+
+        <div class="field">
+          <label class="label" for="req-details">Additional details *</label>
+          <textarea id="req-details" name="details" placeholder="Describe any specific requirements, pets, areas to focus on, preferred schedule, or anything else we should know..." required></textarea>
+        </div>
+
+        <div class="actions" style="margin-top:8px;">
+          <button class="button" type="submit" id="req-submit">Submit Request</button>
+          <span class="subtle">We'll respond within 24 hours.</span>
+        </div>
+      </form>
+    </div>
+
+    <div style="display:grid;gap:18px;">
+      <div class="card">
+        <h3>What happens next?</h3>
+        <ul>
+          <li>We review your request</li>
+          <li>Match with vetted applicants</li>
+          <li>You connect directly</li>
+          <li>Schedule on your terms</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Why use this site?</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 10px;">No agency fees. No commissions. Connect directly with local housekeeping professionals in Las Vegas.</p>
+      </div>
+      <div style="padding:18px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:var(--radius);">
+        <p style="font-size:14px;color:#1e40af;margin:0;">💡 <strong>Tip:</strong> The more detail you provide, the better your match will be.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Housekeeping Jobs in Vegas. All rights reserved.</span>
+    <div style="display:flex;gap:18px;">
+      <a href="index.html">Home</a>
+      <a href="apply.html">Apply</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>

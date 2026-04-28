@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Admin Dashboard – Housekeeping Jobs in Vegas</title>
+  <meta name="robots" content="noindex, nofollow"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html" class="brand">Housekeeping <span>Jobs in Vegas</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">← Back to Site</a>
+        <a href="admin.html" class="active">Admin</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-header">
+    <h1>Admin Dashboard</h1>
+    <p>Review all incoming applications and homeowner requests. This page is private.</p>
+  </div>
+
+  <!-- Stats row -->
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:32px;">
+    <div class="box" style="border-top:4px solid var(--accent);">
+      <div style="font-size:28px;font-weight:800;color:var(--accent);">3</div>
+      <div style="font-size:14px;color:var(--muted);font-weight:500;margin-top:4px;">New Applications</div>
+    </div>
+    <div class="box" style="border-top:4px solid var(--accent2);">
+      <div style="font-size:28px;font-weight:800;color:var(--accent2);">2</div>
+      <div style="font-size:14px;color:var(--muted);font-weight:500;margin-top:4px;">Open Requests</div>
+    </div>
+    <div class="box" style="border-top:4px solid #d97706;">
+      <div style="font-size:28px;font-weight:800;color:#d97706;">1</div>
+      <div style="font-size:14px;color:var(--muted);font-weight:500;margin-top:4px;">Pending Review</div>
+    </div>
+    <div class="box" style="border-top:4px solid #7c3aed;">
+      <div style="font-size:28px;font-weight:800;color:#7c3aed;">6</div>
+      <div style="font-size:14px;color:var(--muted);font-weight:500;margin-top:4px;">Total Submissions</div>
+    </div>
+  </div>
+
+  <!-- Applicant Submissions -->
+  <section style="margin-bottom:40px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+      <h2 style="margin:0;">Applicant Submissions</h2>
+      <span class="pill">3 new</span>
+    </div>
+    <div class="card" style="padding:0;overflow:hidden;">
+      <table class="table" id="applicants-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Work Type</th>
+            <th>Experience</th>
+            <th>Availability</th>
+            <th>Rate</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Jane Doe</strong><br/><span class="subtle">(702) 555-0101</span></td>
+            <td>General housekeeping</td>
+            <td>3–5 years</td>
+            <td>Full-time</td>
+            <td>$20/hr</td>
+            <td><span class="badge badge-new">New</span></td>
+            <td><a href="#" id="view-jane">View →</a></td>
+          </tr>
+          <tr>
+            <td><strong>Maria Garcia</strong><br/><span class="subtle">(702) 555-0182</span></td>
+            <td>Deep cleaning</td>
+            <td>5+ years</td>
+            <td>Part-time</td>
+            <td>$25/hr</td>
+            <td><span class="badge badge-new">New</span></td>
+            <td><a href="#" id="view-maria">View →</a></td>
+          </tr>
+          <tr>
+            <td><strong>Linda Chen</strong><br/><span class="subtle">(702) 555-0140</span></td>
+            <td>Childcare &amp; housekeeping</td>
+            <td>1–2 years</td>
+            <td>Weekends only</td>
+            <td>$18/hr</td>
+            <td><span class="badge badge-pending">Pending</span></td>
+            <td><a href="#" id="view-linda">View →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Homeowner Requests -->
+  <section style="margin-bottom:40px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+      <h2 style="margin:0;">Homeowner Requests</h2>
+      <span class="pill-green pill">2 open</span>
+    </div>
+    <div class="card" style="padding:0;overflow:hidden;">
+      <table class="table" id="requests-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Area</th>
+            <th>Service</th>
+            <th>Frequency</th>
+            <th>Budget</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Alex Johnson</strong><br/><span class="subtle">(702) 555-0210</span></td>
+            <td>Summerlin</td>
+            <td>Weekly housekeeping</td>
+            <td>Weekly</td>
+            <td>$100–$120</td>
+            <td><span class="badge badge-new">New</span></td>
+            <td><a href="#" id="view-alex">View →</a></td>
+          </tr>
+          <tr>
+            <td><strong>Robert Kim</strong><br/><span class="subtle">(702) 555-0345</span></td>
+            <td>Henderson</td>
+            <td>Move-in / move-out</td>
+            <td>One-time</td>
+            <td>$200–$280</td>
+            <td><span class="badge badge-reviewed">Reviewed</span></td>
+            <td><a href="#" id="view-robert">View →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+
+  <footer>
+    <span>© 2026 Housekeeping Jobs in Vegas. All rights reserved.</span>
+    <div style="display:flex;gap:18px;">
+      <a href="index.html">Home</a>
+      <a href="apply.html">Apply</a>
+      <a href="post-request.html">Post a Request</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>
