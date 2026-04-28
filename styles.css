@@ -1,5 +1,125 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
 
+/* ══════════════════════════════════════════
+   SPLASH SCREEN
+══════════════════════════════════════════ */
+#splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(to bottom, rgba(5,5,20,0.72) 0%, rgba(8,8,28,0.88) 60%, #080818 100%),
+    url('vegas-skyline.png') center top / cover no-repeat;
+  overflow: hidden;
+  cursor: default;
+}
+
+/* Sweep-up exit animation — triggered by JS adding .splash-out */
+#splash.splash-out {
+  animation: splashSweepUp 0.85s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+@keyframes splashSweepUp {
+  0%   { transform: translateY(0);      border-bottom-left-radius: 0;    border-bottom-right-radius: 0; }
+  100% { transform: translateY(-100vh); border-bottom-left-radius: 55% 30px; border-bottom-right-radius: 55% 30px; }
+}
+
+/* Content wrapper */
+.splash-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* Logo image */
+.splash-logo-img {
+  width: min(340px, 80vw);
+  opacity: 0;
+  filter: drop-shadow(0 0 30px rgba(0,196,224,0.4)) brightness(1.05);
+  animation: splashLogoIn 0.9s cubic-bezier(0.34,1.56,0.64,1) 0.25s forwards;
+}
+@keyframes splashLogoIn {
+  from { opacity: 0; transform: scale(0.78) translateY(20px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+/* Cyan sparkle pulse on logo */
+.splash-logo-img {
+  animation:
+    splashLogoIn 0.9s cubic-bezier(0.34,1.56,0.64,1) 0.25s forwards,
+    splashGlow   2.4s ease-in-out 1.4s infinite;
+}
+@keyframes splashGlow {
+  0%,100% { filter: drop-shadow(0 0 18px rgba(0,196,224,0.35)) brightness(1.05); }
+  50%     { filter: drop-shadow(0 0 44px rgba(0,196,224,0.80)) brightness(1.15); }
+}
+
+/* Tagline below logo */
+.splash-tagline {
+  margin-top: 18px;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(14px, 2.5vw, 17px);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(148,163,184,0.85);
+  opacity: 0;
+  animation: splashTagIn 0.7s ease-out 1.0s forwards;
+}
+@keyframes splashTagIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Flashing enter prompt */
+.splash-enter {
+  margin-top: 40px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(99,102,241,0.7);
+  opacity: 0;
+  animation: splashEnterIn 0.6s ease-out 1.6s forwards, splashBlink 1.6s ease-in-out 2.4s infinite;
+}
+@keyframes splashEnterIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes splashBlink {
+  0%,100% { opacity: 0.7; }
+  50%     { opacity: 0.2; }
+}
+
+/* Thin neon progress bar at bottom of splash */
+.splash-bar {
+  position: absolute;
+  bottom: 0; left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #6366f1, #00c4e0, #10b981);
+  border-radius: 0 2px 2px 0;
+  animation: splashProgress 2.8s linear 0.3s forwards;
+}
+@keyframes splashProgress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+
+/* ── Header logo image ── */
+.header-logo {
+  height: 36px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 1px 6px rgba(0,196,224,0.25));
+}
+
+
 :root {
   --text: #f1f5f9;
   --text-dark: #0f172a;
